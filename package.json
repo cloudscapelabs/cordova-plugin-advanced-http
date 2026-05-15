@@ -22,9 +22,12 @@
       "android"
     ]
   },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com/"
+  },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/silkimen/cordova-plugin-advanced-http.git"
+    "url": "https://github.com/cloudscapelabs/cordova-plugin-advanced-http"
   },
   "keywords": [
     "cordova",
@@ -34,12 +37,6 @@
     "cordova-android",
     "ssl",
     "tls"
-  ],
-  "engines": [
-    {
-      "name": "cordova",
-      "version": ">=4.0.0"
-    }
   ],
   "author": "Wymsee",
   "contributors": [
